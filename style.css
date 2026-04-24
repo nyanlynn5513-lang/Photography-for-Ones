@@ -1,0 +1,31 @@
+body {
+    font-family:Arial;
+    background: linear-gradient(to right, #eb990bd4, #0515f6fb);
+    color: White;
+    text-align: center;
+}
+header {
+    padding: 20px;
+}
+.card {
+    background-color: rgba(255, 255, 255, 0.1);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+}
+button {
+    padding: 10px 20px;
+    background: rgb(255, 68, 0);
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: yellow;
+}
+.card {transform: transform 0.3s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
